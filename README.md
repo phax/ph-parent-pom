@@ -24,6 +24,9 @@ To use it as your parent POM using the following snippet:
 
 ## News and noteworthy
 
+v3.2.1 - work in progress
+* Updated to taglist-maven-plugin 3.3.1
+
 v3.2.0 - 2026-11-13
 * Removed JUnit 4 (`junit:junit`) from the `dependencyManagement` - declare the version in the consuming project (property `junit4.version` is still available)
 * Removed `jakarta.servlet-api` and `jakarta.servlet.jsp-api` from the `dependencyManagement` - declare the versions in the consuming project (properties `jakarta.servlet-api.version` and `jakarta.servlet.jsp-api.version` are still available)
