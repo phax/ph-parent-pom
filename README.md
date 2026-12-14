@@ -25,6 +25,10 @@ To use it as your parent POM using the following snippet:
 ## News and noteworthy
 
 v3.2.1 - work in progress
+* Updated to dependency-check-maven 13.1.0
+* Updated to maven-failsafe-plugin 3.7.0
+* Updated to maven-surefire-plugin 3.7.0
+* Updated to maven-surefire-report-plugin 3.7.0
 * Updated to taglist-maven-plugin 3.3.1
 
 v3.2.0 - 2026-11-13
