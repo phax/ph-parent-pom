@@ -863,6 +863,9 @@
         <configuration>
           <formatProperties>false</formatProperties>
           <formatXML>true</formatXML>
+          <!-- Leave out the build plugin configurations: they are mostly identical in all artefacts,
+               make up the biggest part of the file and may contain absolute local paths -->
+          <withPluginConfiguration>false</withPluginConfiguration>
           <!-- Emit only an allowlist of non-sensitive system properties and environment
                variables, to avoid leaking local paths, user names or credentials (e.g.
                passed via "-D" or MAVEN_OPTS) into published artifacts -->
