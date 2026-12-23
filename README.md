@@ -28,6 +28,7 @@ v3.2.1 - work in progress
 * The ph-buildinfo-maven-plugin no longer emits the build plugin configurations (`withPluginConfiguration` set to `false`)
 * Updated to dependency-check-maven 13.1.0
 * Updated to maven-failsafe-plugin 3.7.0
+* Updated to maven-source-plugin 3.5.0
 * Updated to maven-surefire-plugin 3.7.0
 * Updated to maven-surefire-report-plugin 3.7.0
 * Updated to ph-buildinfo-maven-plugin 5.0.3
